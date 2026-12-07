@@ -52,7 +52,8 @@ Praticamente tudo que muda com frequência está em **um único arquivo**:
 2. `site.legal.endereco` e `site.legal.diretorTecnico` — endereço do rodapé e responsável técnico com CRM.
    (Razão social e CNPJ já estão preenchidos: 61.523.679 NATALIA VALLESCA SANTOS — CNPJ 61.523.679/0001-98.)
 
-Já configurados: `site.whatsapp` ((22) 98155-3667) e os
+Já configurados: `site.whatsapp` ((22) 98155-3667), `site.clinicUrl`
+(`clinica.incompanytelemedicina.com.br`, usado no botão "Consultório virtual") e os
 `plans[].checkoutUrl` (individual, casal e familiar) na conta da InCompany.
 
 Cada plano abre o `checkoutUrl` quando ele existe; sem `checkoutUrl`, o botão

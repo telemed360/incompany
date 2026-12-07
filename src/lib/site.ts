@@ -19,8 +19,8 @@ export const site = {
   whatsapp: "5522981553667",
   whatsappLabel: "(22) 98155-3667",
 
-  /** ⚠️ PENDENTE: endereço do consultório virtual (plataforma de teleconsulta). */
-  clinicUrl: "",
+  /** Endereço do consultório virtual (plataforma de teleconsulta). */
+  clinicUrl: "https://clinica.incompanytelemedicina.com.br",
 
   /** Endereço que aparece no rodapé. */
   address: "Rua Nossa Senhora da Piedade, 67, Cordeiro, RJ, 28540-000",
